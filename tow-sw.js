@@ -1,6 +1,6 @@
 'use strict';
 const PREFIX = 'towcalculator-static-';
-const CACHE = PREFIX + '2026-11-28-v1';
+const CACHE = PREFIX + '2026-12-07-ad-free-v1';
 const SHELL = [
   '/', '/assets/tow-modern.css', '/assets/calculator.js', '/assets/tow-app.js',
   '/assets/tow-mark.svg', '/assets/hitch-diagram.svg', '/manifest.webmanifest',
